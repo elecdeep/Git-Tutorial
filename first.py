@@ -1,2 +1,4 @@
 a = "Welcome to MLOps playlist"
-b = "welcome to my yt channel"
+b = "Welcome to my YouTube channel"
+
+print(a)
