@@ -1,1 +1,2 @@
-a = "welcome to MLOps playlist"
+a = "Welcome to MLOps playlist"
+b = "welcome to my yt channel"
